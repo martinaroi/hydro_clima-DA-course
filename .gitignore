@@ -1,0 +1,26 @@
+# R files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*.Rproj
+.Rproj.user/
+
+# Output files
+*.png
+*.pdf
+*.jpg
+*.jpeg
+
+# System files
+.DS_Store
+Thumbs.db
+*~
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Data files
+Data/
